@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the Nexus | NeonCore</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="side">
+      <header class="header">
+        <div class="top">
+          <a class="home" href="/">
+            <img class="logo" src="assets/images/logo.svg" alt="NeonCore">
+          </a>
+          <p class="ready-text label">0/5 ready</p>
+        </div>
+        <h1 class="title"><span class="slashes" aria-hidden="true">//</span> Join the Nexus</h1>
+        <p class="title-heading label">Initialize your NeonCore identity</p>
+      </header>
+      <section class="intro">
+        <div class="row">
+          <p class="label">Operator ID</p>
+          <p class="label operator">Unassigned</p>
+        </div>
+        <!-- added for desktop -->
+        <p class="label ready-desktop ready-text">0/5 ready</p>
+        <ul class="status label">
+          <li><span>Callsign</span><span>Pending</span></li>
+          <li><span>Email</span><span>Pending</span></li>
+          <li><span>Password</span><span>Pending</span></li>
+          <li><span>Confirm</span><span>Pending</span></li>
+          <li><span>Terms</span><span>Required</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <form class="form-container" id="form-container" novalidate>
+      <div class="row form-heading">
+        <p class="label white">New operator</p>
+        <p class="label">All <span class="wide">fields </span>required</p>
+      </div>
+      <div class="input-div">
+        <label class="label arrow" for="username">Callsign</label>
+        <input class="input-box" id="username" aria-describedby="username-hint username-error" name="username" type="text" autocomplete="username" placeholder="e.g. Vortex_07" required>
+        <p class="input-text" id="username-hint">3–20 characters: letters, numbers, _ or -</p>
+        <p class="error" id="username-error" hidden></p>
+      </div>
+      <div class="input-div">
+        <label class="label arrow" for="email">Email</label>
+        <input class="input-box" id="email" aria-describedby="email-error" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <p class="error" id="email-error" hidden></p>
+      </div>
+      <div class="input-div">
+        <label class="label arrow" for="password">Password</label>
+        <div class="input-wrap">
+          <input class="input-box" id="password" aria-describedby="password-hint password-error" name="password" type="password" autocomplete="new-password" required>
+          <button type="button" class="eye" aria-label="Show password" aria-pressed="false"><img src="assets/images/icon-eye.svg" alt=""></button>
+        </div>
+        <div class="lines" aria-hidden="true">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </div>
+        <div class="meta">
+          <p class="input-text" id="password-hint">At least 8 characters</p>
+          <p class="error" id="password-error" hidden></p>
+          <p class="strength" id="password-strength"></p>
+        </div>
+      </div>
+      <div class="input-div">
+        <label class="label arrow" for="confirm">Confirm password</label>
+        <div class="input-wrap">
+          <input class="input-box" id="confirm" aria-describedby="confirm-error" name="confirm" type="password" autocomplete="new-password" required>
+          <button type="button" class="eye" aria-label="Show password" aria-pressed="false"><img src="assets/images/icon-eye.svg" alt=""></button>
+        </div>
+        <p class="error" id="confirm-error" hidden></p>
+      </div>
+      <div class="input-div">
+        <label class="check"><input type="checkbox" name="terms" aria-describedby="terms-error" required>
+          <span>I accept the <a class="accent" href="#">Terms</a> and <a class="accent" href="#">Privacy Policy</a>.</span></label>
+        <p class="error" id="terms-error" hidden></p>
+      </div>
+      <p class="sr-only" id="form-status" role="status"></p>
+      <button class="btn" type="submit" id="submit-btn">Initialize account</button>
+      <p class="text">Already an operator? <a class="accent" href="#">Log in</a></p>
+    </form>
+  </main>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="https://chikamsodev.github.io/Personal-Portfolio/">Nwoha Chikamso</a>.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

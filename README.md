@@ -37,8 +37,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution URL](https://github.com/ChikamsoDev/gamer-signup-form)
+- Live Site URL: [Live site URL](https://chikamsodev.github.io/gamer-signup-form/)
 
 ## My process
 I had started out with a wireframe sketch using a pen and paper designing what elements would be kept were it's styling and when i was done i handed it over to Claude AI and asked it to generate both the HTML and CSS files i quickly inspected it and made my changes in the fonts and root variables as it made some errors there next was JS i started by designing some form validation, and completed the design
